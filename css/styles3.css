@@ -1,0 +1,38 @@
+#tree-container {
+flex: 1;
+overflow: auto;
+padding: 10px 14px 14px;
+}
+ul.tree-root, ul.children {
+list-style: none;
+margin: 0;
+padding-left: 18px;
+}
+ul.tree-root {
+padding-left: 0;
+}
+.node {
+position: relative;
+margin: 2px 0;
+padding: 2px 4px;
+border-radius: 6px;
+display: flex;
+align-items: center;
+gap: 4px;
+transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.node.dragging {
+opacity: 0.4;
+}
+.drag-indicator {
+position: fixed;
+height: 2px;
+background: #3b82f6;
+z-index: 9999;
+pointer-events: none;
+}
+.node.drop-target {
+outline: 1px dashed #3b82f6;
+background: rgba(15,23,42,0.9);
+box-shadow: 0 0 0 1px rgba(56,189,248,0.7);
+}
